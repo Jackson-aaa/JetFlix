@@ -1,0 +1,907 @@
+*{
+    background-color: black;
+    padding: 0;
+    margin: 0;
+    scroll-behavior: smooth;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+*::-webkit-scrollbar{
+    display: none;
+}
+
+header{
+    position: fixed;
+    top: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 85px;
+    width: 100%;
+    background: linear-gradient(to bottom, black, transparent);
+    transition: all 0.3s linear;
+    
+}
+
+header *{
+    background: none;
+}
+
+#top_movie{
+    position: absolute;
+    background: url(img/movies_img/ShangChi.jpg);
+    opacity: 0.4;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 800px;
+}
+
+.logo_header{
+    text-decoration: none;
+    font-family: 'Bebas Neue';
+    font-weight: 400;
+    font-size: 50px;
+    line-height: 77px;
+    color: #C3C4C6;
+    margin-left: 2rem;
+}
+
+.logo_header::before{
+    content: "JET";
+    color: #C3C4C6;
+    transition: all 0.1s linear;
+}
+
+.logo_header::after{
+    content: "FLIX";
+    color: #C3C4C6;
+    transition: all 0.1s linear;
+}
+
+.logo_header:hover::before{
+    content: "JET";
+    color: #FFFFFF;
+    text-shadow: 0px 2px 8px #C3C4C6;
+}
+
+.logo_header:hover::after{
+    content: "FLIX";
+    color: #66fcf1;
+    text-shadow: 0px 2px 8px #46A29F;
+}
+
+.menu_header a{
+    text-decoration: none;
+    font-family: 'Jost';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 35px;
+    color: #FFFFFF;
+    margin-right: 2rem;
+    transition: all 0.09s linear;
+}
+
+.menu_header_nm:hover{
+    color: #66fcf1;
+    text-shadow: 0px 2px 8px #46A29F;
+}
+
+#menu_header_nm_onpage{
+    color: #66fcf1;
+    text-shadow: 0px 2px 8px #46A29F;
+}
+
+.menu_header_si{
+    border: 2px solid #66FCF1;
+    border-radius: 100px;
+    padding-inline: 35px;
+    padding-block: 5px;
+    transition: all 0.09s linear;
+}
+
+.menu_header_si:hover{
+    box-shadow: #46A29F 0px 2px 8px 0px;
+}
+
+#index_sign_up_wrap{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top: 500px;
+    left: 50%;
+    transform: translate(-50%, 0);
+    background: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#index_sign_up_button{
+    cursor: pointer;
+    margin-top: 30px;
+    text-decoration: none;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #C3C4C6;
+    font-family: 'Libre Barcode 39 Text';
+    font-weight: 400;
+    font-size: 50px;
+    line-height: 64px;
+    border: 3px solid #46A29F;
+    padding-inline: 35px;
+    padding-block: 20px;
+    box-shadow: #46A29F 0px 2px 8px 0px;
+}
+
+/* #index_input_mail{
+    width: 25%;
+    height: 40px;
+    padding: 5px 20px;
+    background: rgba(11, 12, 16, 1);
+    border-radius: 6px;
+    font-family: 'Jost';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 35px;
+    color: #FFFFFF;
+    opacity: 0.8;
+} */
+
+#index_sign_up_button:hover{
+    
+}
+
+.back_top{
+    display: none;
+    z-index: 1;
+    cursor: pointer;
+    position: fixed;
+    width: 50px;
+    height: 50px;
+    background-color: rgb(255, 253, 253, 0.8);
+    background-image: url(icon/up.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    bottom: 30px;
+    right: 30px;
+    border-radius: 3px;
+}
+
+.back_top:hover{
+    box-shadow: rgba(122, 122, 122, 0.2) 0px 2px 8px 0px;
+}
+
+/* SignUp */
+#signup_background{
+    background: url(/img/Dark\ Blue\ .jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-size: cover;
+}
+
+
+/* Popular */
+.popular_jumbo{
+    background-color: black;
+    height: 700px;
+}
+
+.popular_jumbo_wrap{
+    background: none;
+    display: flex;
+    align-items: end;
+    height: 100%;
+    background-color: black;
+}
+
+.popular_jumbo_content{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.popular_jumbo_content button{
+    cursor: pointer;
+    height: 100%;
+    width: 5%;
+    border: none;
+    font-family: 'Jost';
+    font-weight: bolder;
+    font-size: 50px;
+    color: #0b0c10;
+    text-shadow: 0px 0px 5px #66FCF1;
+}
+
+.popular_jumbo_button_left{
+    background: linear-gradient(to right, rgba(0,0,0,0.1), transparent);
+    
+}
+
+.popular_jumbo_button_right{
+    background: linear-gradient(to left, rgba(0,0,0,0.1), transparent);
+}
+
+.popular_jumbo_button_left:hover{
+    background: linear-gradient(to right, rgba(0,0,0,0.35), transparent);
+}
+
+.popular_jumbo_button_right:hover{
+    background: linear-gradient(to left, rgba(0,0,0,0.35), transparent);
+}
+
+.popular_jumbo_box{
+    cursor: pointer;
+    position: absolute;
+    left: 9%;
+    background: none;
+    height: fit-content;
+    width: 36%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.popular_jumbo_title{
+    background: none;
+    font-family: 'Jost';
+    font-weight: 1000;
+    font-size: 65px;
+    color: #FFFFFF;
+    margin: none;
+}
+
+.popular_jumbo_description{
+    background: none;
+    font-family: 'Jost';
+    font-size: 15px;
+    color: #FFFFFF;
+}
+
+.popular_jumbo_trailer{
+    text-decoration: none;
+    font-family: 'Jost';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 30px;
+    color: #FFFFFF;
+    border: 2px solid #1F2833;
+    background-color: #0b0c10;
+    margin-right: 2rem;
+    border-radius: 100px;
+    padding-inline: 30px;
+    padding-block: 5px;
+    width: fit-content;
+    margin-top: 20px;
+    transition: 0.2s;
+}
+
+.popular_jumbo_trailer:hover{
+    background-color: #46A29F;
+}
+
+#popular_jumbo_img_shangchi{
+    background: linear-gradient(to top, black, transparent) , url(/img/movies_img/ShangChi.jpg);
+    opacity: 0.8;
+    background-repeat: no-repeat, no-repeat;
+    background-size: 100% 50%, cover;
+    background-position: bottom, top;
+}
+#popular_jumbo_img_shangchi .popular_jumbo_box .popular_jumbo_title{
+    font-size: 50px;
+}
+
+#Avatar{
+    display: none;
+}
+
+#popular_jumbo_img_avatar{
+    background: linear-gradient(to top, black, transparent), url(/img/movies_img/Avatar.jpg);
+    opacity: 0.8;
+    background-repeat: no-repeat, no-repeat;
+    background-size: 100% 50%, cover;
+    background-position: bottom, center;
+}
+
+#popular_jumbo_img_avatar .popular_jumbo_box .popular_jumbo_title{
+    font-size: 56px;
+}
+
+#MortalKombat{
+    display: none;
+}
+
+#popular_jumbo_img_mortalkombat{
+    background: linear-gradient(to top, black, transparent), url(/img/movies_img/MortalKombat.jpg);
+    opacity: 0.8;
+    background-repeat: no-repeat, no-repeat;
+    background-size: 100% 50%, cover;
+    background-position: bottom, center;
+}
+
+#popular_jumbo_img_mortalkombat .popular_jumbo_box .popular_jumbo_title{
+    font-size: 54px;
+}
+
+#DemonSlayer{
+    display: none;
+}
+
+#popular_jumbo_img_demonslayer{
+    background: linear-gradient(to top, black, transparent), url(/img/movies_img/DemonSlayer.png);
+    opacity: 0.8;
+    background-repeat: no-repeat, no-repeat;
+    background-size: 100% 50%, cover;
+    background-position: bottom, top;
+}
+
+#popular_jumbo_img_demonslayer .popular_jumbo_box{
+    width: 30%;
+    left: 59%;
+}
+
+#popular_jumbo_img_demonslayer .popular_jumbo_box .popular_jumbo_title{
+    font-size: 54px;
+}
+
+#JohnWick{
+    display: none;
+}
+
+#popular_jumbo_img_johnwick{
+    background: linear-gradient(to top, black, transparent), url(/img/movies_img/JohnWick.jpeg);
+    opacity: 0.8;
+    background-repeat: no-repeat, no-repeat;
+    background-size: 100% 50%, cover;
+    background-position: bottom, top;
+}
+
+#popular_jumbo_img_johnwick .popular_jumbo_box{
+    width: 28%;
+}
+
+.popular_content{
+    height: fit-content;
+    background: linear-gradient(to bottom, black, #0b0c10), #0b0c10;
+    background-repeat: no-repeat, no-repeat;
+    background-size: 100% 60%, cover;
+    background-position: top, center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    padding-bottom: 110px;
+}
+
+.popular_content *{
+    background: none;
+}
+
+.popular_content_wrap{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-inline: 10%;
+    justify-content: space-between;
+}
+
+.popular_content_title{
+    background: none;
+    font-family: 'Jost';
+    font-weight: 1000;
+    font-size: 35px;
+    color: #FFFFFF;
+    margin: none;
+}
+
+.popular_content_cast_title{
+    background: none;
+    font-family: 'Jost';
+    font-weight: 500;
+    font-size: 25px;
+    color: #FFFFFF;
+    margin: 10px 0 5px 10px;
+}
+
+.popular_content_description{
+    min-height: 400px;
+    width: 60%;
+}
+
+.popular_trailer{
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    width: 550px;
+    height: 340px;
+}
+
+.popular_content_cast{
+    display: flex;
+    align-items: start;
+    overflow: auto;
+    flex-wrap: wrap;
+    width: fit-content;
+    height: 250px;
+    width: 90%;
+}
+
+.popular_cast_card{
+    display: flex;
+    flex-direction: row;
+    height: 80px;
+    width: 280px;
+    margin: 10px;
+}
+
+.popular_content_cast_img{
+    height: 100%;
+    border-radius: 3px 0 0 3px;
+}
+
+.popular_content_cast_name{
+    font-family: 'Jost';
+    font-size: 15px;
+    color: #FFFFFF;
+    font-weight: bold;
+    height: min-content;
+    overflow: visible;
+}
+
+.popular_content_cast_char{
+    font-family: 'Jost';
+    font-size: 15px;
+    color: #c9c9c9;
+}
+
+.popular_cast_card_back{
+    background:#1F2833;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    padding-inline: 15px;
+    border-radius: 0 3px 3px 0;
+}
+
+.popular_content_genre{
+    background: none;
+    font-family: 'Jost';
+    font-size: 15px;
+    color: #FFFFFF;
+    margin: 1px 0 0 3px;
+}
+
+.popular_pd_wrap{
+    display: flex;
+}
+
+.popular_pd_button{
+    text-decoration: none;
+    background: #c9c9c9;
+    font-family: 'Jost';
+    font-weight: bold;
+    font-size: 18px;
+    color: black;
+    margin-top: 25px;
+    margin-right: 20px;
+    padding-inline: 15px;
+    padding-block: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    border: 2px solid #1F2833;
+    transition: 0.2s;
+}
+
+.popular_pd_button:hover{
+    box-shadow: #cfebea 0px 2px 8px 0px;
+}
+
+.popular_pd_button img{
+    width: 18px;
+    height: 18px;
+    margin-right: 10px;
+}
+
+
+#AvatarDetail{
+    display: none;
+}
+
+#MortalKombatDetail{
+    display: none;
+}
+
+#DemonSlayerDetail{
+    display: none;
+}
+
+#JohnWickDetail{
+    display: none;
+}
+
+/* Movies */
+
+hr{
+    color: #1F2833;
+    height: 5px;
+    border: none;
+}
+
+.movie_jumbo{
+    background-color: black;
+    height: 700px;
+}
+
+.movie_jumbo_wrap{
+    background: none;
+    display: flex;
+    align-items: end;
+    height: 100%;
+    background-color: black;
+}
+
+.movie_jumbo_content{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.movie_jumbo_box{
+    position: absolute;
+    left: 9%;
+    background: none;
+    height: fit-content;
+    width: 47%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.movie_jumbo_title{
+    background: none;
+    font-family: 'Jost';
+    font-weight: 1000;
+    font-size: 60px;
+    color: #FFFFFF;
+    margin: none;
+}
+
+.movie_jumbo_description{
+    background: none;
+    font-family: 'Jost';
+    font-size: 15px;
+    width: 70%;
+    color: #FFFFFF;
+}
+
+.movie_jumbo_detail{
+    text-decoration: none;
+    font-family: 'Jost';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 30px;
+    color: #FFFFFF;
+    border: 2px solid #1F2833;
+    background-color: #0b0c10;
+    margin-right: 2rem;
+    border-radius: 100px;
+    padding-inline: 30px;
+    padding-block: 5px;
+    width: fit-content;
+    margin-top: 20px;
+}
+
+#movie_jumbo_img{
+    background: linear-gradient(to top, rgba(0,0,0,0.2), rgba(0,0,0,0.2)) , url(/img/movies_img/ShangChi.jpg);
+    opacity: 0.8;
+    background-repeat: no-repeat, no-repeat;
+    background-size: cover, cover;
+    background-position: bottom, top;
+}
+
+.movie_cat_bar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 70px;
+    align-items: center;
+}
+
+.movie_cat_bar *{
+    background: none;
+}
+
+.movie_cat_part{
+    cursor: pointer;
+    font-family: 'Jost';
+    font-size: 20px;
+    color: white;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-inline: 2px;
+    border-radius: 3px;
+    border: #1F2833 solid 1px;
+}
+
+#All{
+    background-image: linear-gradient(to top, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(/img/category_img/All.jpg);
+    background-position: center,center;
+    background-size: cover,100%;
+    background-repeat: no-repeat,no-repeat;
+    transition: all 0.2s linear;
+    border-bottom: 3px solid #66FCF1;
+}
+#All:hover{
+    background-image: linear-gradient(to top, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(/img/category_img/All.jpg);
+    background-position: center,center;
+    background-size: cover,110%;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Action{
+    background-image: linear-gradient(to top, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(/img/category_img/Action.jpg);
+    background-position: center,top;
+    background-size: cover,100%;
+    background-repeat: no-repeat,no-repeat;
+    transition: all 0.2s linear;
+}
+#Action:hover{
+    background-image: linear-gradient(to top, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(/img/category_img/Action.jpg);
+    background-position: center,top;
+    background-size: cover,110%;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Kids{
+    background-image: linear-gradient(to top, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(/img/category_img/Kids.jpg);
+    background-position: center,center;
+    background-size: cover,100%;
+    background-repeat: no-repeat,no-repeat;
+    transition: all 0.2s linear;
+}
+#Kids:hover{
+    background-image: linear-gradient(to top, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(/img/category_img/Kids.jpg);
+    background-position: center,center;
+    background-size: cover,110%;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Fantasy{
+    background-image: linear-gradient(to top, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(/img/category_img/Fantasy.jpeg);
+    background-position: center,center;
+    background-size: cover,100%;
+    background-repeat: no-repeat,no-repeat;
+    transition: all 0.2s linear;
+}
+#Fantasy:hover{
+    background-image: linear-gradient(to top, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(/img/category_img/Fantasy.jpeg);
+    background-position: center,center;
+    background-size: cover,110%;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Anime{
+    background-image: linear-gradient(to top, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(/img/category_img/Anime.jpg);
+    background-position: center,center;
+    background-size: cover,100%;
+    background-repeat: no-repeat,no-repeat;
+    transition: all 0.2s linear;
+}
+#Anime:hover{
+    background-image: linear-gradient(to top, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(/img/category_img/Anime.jpg);
+    background-position: center,center;
+    background-size: cover,110%;
+    background-repeat: no-repeat,no-repeat;
+}
+
+.movie_content{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-block: 10px;
+}
+
+.movie_content_wrap{
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding-inline: auto;
+    width: fit-content;
+}
+
+.movie_content_card{
+    cursor: pointer;
+    margin: 10px;
+    margin-block: 10px;
+    display: flex;
+    flex-direction: column;
+    background: rgb(5, 5, 5);
+    transition: 0.15s;
+    width: 200px;
+    overflow-wrap: break-word;
+    overflow-x: hidden;
+}
+
+.movie_content_card:hover{
+    box-shadow: rgba(100, 100, 100, 0.2) 0px 2px 8px 0px;
+}
+
+.movie_content_card p{
+    background: none;
+    font-family: 'Jost';
+    font-size: 17px;
+    font-weight: bold;
+    color: white;
+    margin-top: 10px;
+    margin-inline: 10px;
+    height: 60px;
+}
+
+.movie_content_card_img{
+    width: 200px;
+    height: 300px;
+}
+
+#Card_TopGunMaverick{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/TopGunMaverick.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_HowToTrainYourDragon{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/HowToTrainYourDragon.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_HarryPotter{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/HarryPotter.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_SpiritedAway{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/SpiritedAway.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_IronMan{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/IronMan3.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_DespicableMe{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/DespicableMe.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_LordRings{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/LordOfTheRings.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_Suzume{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/Suzume.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_ShangChi{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/ShangChi.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_KungFuPanda{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/KungFuPanda.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_MortalKombat{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/MortalKombat.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_Pancreas{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/IWantToEatYourPancreas.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_FastFurious{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/FastAndFurious9.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_HotelTransylvania{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/HotelTransylvania.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_FantasticBeasts{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/FantasticBeasts.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_DemonSlayer{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/KimetsuNoYaiba.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_JohnWick{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/JohnWick4.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_Avatar{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/TheLastAirbender.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_PercyJackson{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/PercyJackson.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+#Card_TunnelSummer{
+    background-image: linear-gradient(to top, rgb(5,5,5), transparent), url(/img/movies_img_card/NatsuENoTunnel.jpg);
+    background-position: bottom,center;
+    background-size: 100% 50%,cover;
+    background-repeat: no-repeat,no-repeat;
+}
+
+@media screen and (max-width: 768px) {
+    header{
+        display: none;
+    }
+}

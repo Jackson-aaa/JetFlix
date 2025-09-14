@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JetFlix: Movies</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Jost&family=Libre+Barcode+39+Text&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <header class="header_norm">
+        <a href="index.html" class="logo_header"></a>
+        <div class="menu_header">
+            <a class="menu_header_nm" href="popular.html" >News & Popular</a>
+            <a class="menu_header_nm" id="menu_header_nm_onpage" href="movie.html">Movies</a>
+            <a class="menu_header_si  menu_header_si_norm" href="#">Sign In</a>
+        </div>
+    </header>
+
+    <div class="movie_jumbo">
+        <div class="movie_jumbo_wrap">
+            <div class="movie_jumbo_content" id="movie_jumbo_img">
+                <div class="movie_jumbo_box">
+                    <p class="movie_jumbo_title">The Mandalorian</p>
+                    <p class="movie_jumbo_description">The travels of a lone bounty hunter in the outer reaches of the galaxy, far from the authority of the New Republic.</p>
+                    <a href="detail.html" class="movie_jumbo_detail">Detail</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <hr>
+
+    <div class="movie_cat_bar">
+        <div class="movie_cat_part" id="All" onclick="changeCategory('All')">
+            <p>All</p>
+        </div>
+        <div class="movie_cat_part" id="Action" onclick="changeCategory('Action')">
+            <p>Action</p>
+        </div>
+        <div class="movie_cat_part" id="Kids" onclick="changeCategory('Kids')">
+            <p>Kids & Family</p>
+        </div>
+        <div class="movie_cat_part" id="Fantasy" onclick="changeCategory('Fantasy')">
+            <p>Fantasy</p>
+        </div>
+        <div class="movie_cat_part" id="Anime" onclick="changeCategory('Anime')">
+            <p>Anime</p>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="movie_content">
+        <div class="movie_content_wrap" id="movie_content_all">
+            <!--  -->
+            <div class="movie_content_card movie_content_card_action">
+                <div class="movie_content_card_img" id="Card_Mandalorian"></div>
+                <p>The Mandalorian</p>
+            </div>
+            <div class="movie_content_card movie_content_card_action">
+                <div class="movie_content_card_img" id="Card_TopGunMaverick"></div>
+                <p>Top Gun: Maverick</p>
+            </div>
+            <div class="movie_content_card movie_content_card_kids">
+                <div class="movie_content_card_img" id="Card_HowToTrainYourDragon"></div>
+                <p>How to Train Your Dragon</p>
+            </div>
+            <div class="movie_content_card movie_content_card_fantasy">
+                <div class="movie_content_card_img" id="Card_HarryPotter"></div>
+                <p>Harry Potter and the Sorcerer's Stone</p>
+            </div>
+            <div class="movie_content_card movie_content_card_anime">
+                <div class="movie_content_card_img" id="Card_SpiritedAway"></div>
+                <p>Sprited Away</p>
+            </div>
+            <!--  -->
+            <div class="movie_content_card movie_content_card_action">
+                <div class="movie_content_card_img" id="Card_IronMan"></div>
+                <p>Iron Man 3</p>
+            </div>
+            <div class="movie_content_card movie_content_card_kids">
+                <div class="movie_content_card_img" id="Card_DespicableMe"></div>
+                <p>Despicable Me</p>
+            </div>
+            <div class="movie_content_card movie_content_card_fantasy">
+                <div class="movie_content_card_img" id="Card_LordRings"></div>
+                <p>The Lord of the Rings: The Fellowship of the Ring</p>
+            </div>
+            <div class="movie_content_card movie_content_card_anime">
+                <div class="movie_content_card_img" id="Card_Suzume"></div>
+                <p>Suzume</p>
+            </div>
+            <!--  -->
+            <div class="movie_content_card movie_content_card_action">
+                <div class="movie_content_card_img" id="Card_ShangChi"></div>
+                <p>Shang-Chi and the Legends of the Ten Rings</p>
+            </div>
+            <div class="movie_content_card movie_content_card_kids">
+                <div class="movie_content_card_img" id="Card_KungFuPanda"></div>
+                <p>Kung Fu Panda</p>
+            </div>
+            <div class="movie_content_card movie_content_card_fantasy">
+                <div class="movie_content_card_img" id="Card_MortalKombat"></div>
+                <p>Mortal Kombat</p>
+            </div>
+            <div class="movie_content_card movie_content_card_anime">
+                <div class="movie_content_card_img" id="Card_Pancreas"></div>
+                <p>I Want to Eat Your Pancreas</p>
+            </div>
+            <!--  -->
+            <div class="movie_content_card movie_content_card_action">
+                <div class="movie_content_card_img" id="Card_FastFurious"></div>
+                <p>Fast And Furious 9</p>
+            </div>
+            <div class="movie_content_card movie_content_card_kids">
+                <div class="movie_content_card_img" id="Card_HotelTransylvania"></div>
+                <p>Hotel Transylvania</p>
+            </div>
+            <div class="movie_content_card movie_content_card_fantasy">
+                <div class="movie_content_card_img" id="Card_FantasticBeasts"></div>
+                <p>Fantastic Beasts and Where to Find Them</p>
+            </div>
+            <div class="movie_content_card movie_content_card_anime">
+                <div class="movie_content_card_img" id="Card_DemonSlayer"></div>
+                <p>Demon Slayer the Movie: Mugen Train</p>
+            </div>
+            <!--  -->
+            <div class="movie_content_card movie_content_card_action">
+                <div class="movie_content_card_img" id="Card_JohnWick"></div>
+                <p>John Wick: Chapter 4</p>
+            </div>
+            <div class="movie_content_card movie_content_card_kids">
+                <div class="movie_content_card_img" id="Card_Avatar"></div>
+                <p>The Last Airbender</p>
+            </div>
+            <div class="movie_content_card movie_content_card_fantasy">
+                <div class="movie_content_card_img" id="Card_PercyJackson"></div>
+                <p>Percy Jackson & the Olympians: The Lightning Thief</p>
+            </div>
+            <div class="movie_content_card movie_content_card_anime">
+                <div class="movie_content_card_img" id="Card_TunnelSummer"></div>
+                <p>The Tunnel to Summer, the Exit of Goodbyes</p>
+            </div>
+            
+        </div>
+    </div>
+
+    <div class="back_top" onclick="backTop()">
+    </div>
+
+    <footer>
+        <div>
+            <a href="https://www.instagram.com/" target="_blank"><img src="icon/instagram.png" alt=""></a>
+            <a href="https://www.facebook.com/" target="_blank"><img src="icon/facebook.png" alt=""></a>
+            <a href="https://www.twitter.com/" target="_blank"><img src="icon/twitter.png" alt=""></a>
+        </div>
+        <p>Copyright © 2023 JetFlix. All Rights Reserved.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>

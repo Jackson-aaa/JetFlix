@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JeTFlix: SignUp</title>
+
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Jost&family=Libre+Barcode+39+Text&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+    <header id="sign_up_header">
+        <a href="index.html" class="logo_header"></a>
+        <div class="menu_header">
+            <a class="menu_header_si" href="#">Sign In</a>
+        </div>
+    </header>
+
+    <div class="sign_up_container">
+        <p id="sign_up_title">SIGN UP FOR JETFLIX</p>
+        <form action="index.html" class="sign_up_form">
+            <label for="email">Email</label>
+            <input type="text" name="Email" id="email" placeholder="Enter your email" onkeyup="validateEmpty('email')">
+            <p id="email_warning" class="warning"></p>
+            <label for="name">Name</label>
+            <input type="text" name="Name" id="name" placeholder="Enter your name" onkeyup="validateEmpty('name')">
+            <p id="name_warning" class="warning"></p>
+            <label for="password">Password</label>
+            <input type="password" name="Password" id="password" placeholder="Enter your password" onkeyup="validateEmpty('password')">
+            <p id="password_warning" class="warning"></p>
+            <label for="confirmpassword">Confirm Password</label>
+            <input type="password" name="Confirm Password" id="confirmpassword" placeholder="Re-enter your password" onkeyup="validateEmpty('confirmpassword')">
+            <p id="confirmpassword_warning" class="warning"></p>
+            <label for="dob">Date Of Birth</label>
+            <input type="date" name="Date of Birth" id="dob" onchange="validateEmpty('dob')">
+            <p id="dob_warning" class="warning"></p>
+            <label for="gender">Gender</label>
+            <select name="Gender" id="gender" onchange="validateEmpty('gender')">
+                <option value="" selected>Select</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+            </select>
+            <p id="gender_warning" class="warning"></p>
+            <div id="checkbox_wrap">
+                <input id="checkbox" type="checkbox" name="tnc">
+                <p id="checkbox_label">I agree to <a href="#">terms and conditions</a> and the <a href="#">privacy policy</a></p>
+            </div>
+            <p id="checkbox_warning" class="warning"></p>
+            <div id="sign_up_button_wrap">
+                <button class="sign_up_button" type="submit" onclick="return validateSignUp()">Sign Up</button>
+            </div>
+        </form>
+    </div>
+
+    <footer class='sign_up_footer'>
+        <div>
+            <a href="https://www.instagram.com/" target="_blank"><img src="icon/instagram.png" alt=""></a>
+            <a href="https://www.facebook.com/" target="_blank"><img src="icon/facebook.png" alt=""></a>
+            <a href="https://www.twitter.com/" target="_blank"><img src="icon/twitter.png" alt=""></a>
+        </div>
+        <p>Copyright © 2023 JetFlix. All Rights Reserved.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

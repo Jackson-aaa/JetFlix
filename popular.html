@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JetFlix: News & Popular</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Jost&family=Libre+Barcode+39+Text&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <header class="header_norm">
+        <a href="index.html" class="logo_header"></a>
+        <div class="menu_header">
+            <a class="menu_header_nm" id="menu_header_nm_onpage" href="popular.html" >News & Popular</a>
+            <a class="menu_header_nm" href="movie.html">Movies</a>
+            <a class="menu_header_si  menu_header_si_norm" href="#">Sign In</a>
+        </div>
+    </header>
+
+    <div class="popular_jumbo">
+        <div class="popular_jumbo_wrap" id="ShangChi">  
+            <div class="popular_jumbo_content" id="popular_jumbo_img_shangchi">
+                <div class="popular_jumbo_box" onclick="showPopularDetail('ShangChi')">
+                    <p class="popular_jumbo_title">Shang-Chi and the Legend of the Ten Rings</p>
+                    <p class="popular_jumbo_description">Shang-Chi, a martial artist, lives a quiet life after he leaves his father and the shadowy Ten Rings organisation behind. Years later, he is forced to confront his past when the Ten Rings attack him.</p>
+                    <a class="popular_jumbo_trailer">Trailer</a>
+                </div>
+                <button class="popular_jumbo_button_left" onclick="changeJumboL('ShangChi')">&#x2039;</button>
+                <button class="popular_jumbo_button_right" onclick="changeJumboR('ShangChi')">&#x203A;</button>
+            </div>
+        </div>
+        <div class="popular_jumbo_wrap" id="Avatar">  
+            <div class="popular_jumbo_content" id="popular_jumbo_img_avatar">
+                <div class="popular_jumbo_box" onclick="showPopularDetail('Avatar')">
+                    <p class="popular_jumbo_title">The Last Airbender</p>
+                    <p class="popular_jumbo_description">Aang, a 12-year-old boy, must put his childhood aside to impede chaos that the Fire Nation is creating. He embarks on a quest to restore harmony in the nations of Water, Earth and Air.</p>
+                    <a class="popular_jumbo_trailer">Trailer</a>
+                </div>
+                <button class="popular_jumbo_button_left" onclick="changeJumboL('Avatar')">&#x2039;</button>
+                <button class="popular_jumbo_button_right" onclick="changeJumboR('Avatar')">&#x203A;</button>
+            </div>
+        </div>
+        <div class="popular_jumbo_wrap" id="MortalKombat">  
+            <div class="popular_jumbo_content" id="popular_jumbo_img_mortalkombat">
+                <div class="popular_jumbo_box" onclick="showPopularDetail('MortalKombat')">
+                    <p class="popular_jumbo_title">Mortal Kombat</p>
+                    <p class="popular_jumbo_description">Cole Young, a washed-up MMA fighter, is chosen to join a team of champions in a high-stakes battle to prevent the Earth from being taken over by Outworld.</p>
+                    <a class="popular_jumbo_trailer">Trailer</a>
+                </div>
+                <button class="popular_jumbo_button_left" onclick="changeJumboL('MortalKombat')">&#x2039;</button>
+                <button class="popular_jumbo_button_right" onclick="changeJumboR('MortalKombat')">&#x203A;</button>
+            </div>
+        </div>
+        <div class="popular_jumbo_wrap" id="DemonSlayer">  
+            <div class="popular_jumbo_content" id="popular_jumbo_img_demonslayer">
+                <div class="popular_jumbo_box" onclick="showPopularDetail('DemonSlayer')">
+                    <p class="popular_jumbo_title">Demon Slayer the Movie: Mugen Train</p>
+                    <p class="popular_jumbo_description">A boy raised by boars, who wears a boar's head, boards the Infinity Train on a new mission with the Flame Pillar along with another boy who reveals his true power when he sleeps. Their mission is to defeat a demon who has been tormenting people and killing the demon slayers who oppose it.</p>
+                    <a class="popular_jumbo_trailer">Trailer</a>
+                </div>
+                <button class="popular_jumbo_button_left" onclick="changeJumboL('DemonSlayer')">&#x2039;</button>
+                <button class="popular_jumbo_button_right" onclick="changeJumboR('DemonSlayer')">&#x203A;</button>
+            </div>
+        </div>
+        <div class="popular_jumbo_wrap" id="JohnWick">
+            <div class="popular_jumbo_content" id="popular_jumbo_img_johnwick">
+                <div class="popular_jumbo_box" onclick="showPopularDetail('JohnWick')">
+                    <p class="popular_jumbo_title">John Wick: Chapter 4</p>
+                    <p class="popular_jumbo_description">With the price on his head ever increasing, legendary hit man John Wick takes his fight against the High Table global as he seeks out the most powerful players in the underworld, from New York to Paris to Japan to Berlin.</p>
+                    <span class="popular_jumbo_trailer">Trailer</span>
+                </div>
+                <button class="popular_jumbo_button_left" onclick="changeJumboL('JohnWick')">&#x2039;</button>
+                <button class="popular_jumbo_button_right" onclick="changeJumboR('JohnWick')">&#x203A;</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="popular_content">
+
+        <div class="popular_content_wrap" id="ShangChiDetail">
+            <div class="popular_content_description">
+                <p class="popular_content_title">Shang-Chi and the Legend of the Ten Rings</p>
+                <p class="popular_content_genre">Genre: Action &#183; Superhero</p>
+                <p class="popular_content_cast_title">Featured Cast</p>
+                <div class="popular_content_cast">
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/ShangChi/SimuLiu.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Simu Liu</p>
+                            <p class="popular_content_cast_char">Shaun / Shang-Chi</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/ShangChi/Awkwafina.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Awkwafina</p>
+                            <p class="popular_content_cast_char">Katy Chen</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/ShangChi/ZhangMengEr.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Zhang Meng'er</p>
+                            <p class="popular_content_cast_char">Xu Xialing</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/ShangChi/FalaChen.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Fala Chen</p>
+                            <p class="popular_content_cast_char">Ying Li</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/ShangChi/FlorianMunteanu.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Florian Munteanu</p>
+                            <p class="popular_content_cast_char">Razor Fist</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/ShangChi/BenedictWong.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Benedict Wong</p>
+                            <p class="popular_content_cast_char">Wong</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/ShangChi/YuenWah.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Yuen Wah</p>
+                            <p class="popular_content_cast_char">Master Guang Bo</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/ShangChi/MichelleYeoh.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Michelle Yeoh</p>
+                            <p class="popular_content_cast_char">Ying Nan</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/ShangChi/BenKingsley.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Ben Kingsley</p>
+                            <p class="popular_content_cast_char">Trevor Slattery</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/ShangChi/TonyLeungChiuWai.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Tony Leung Chiu-wai</p>
+                            <p class="popular_content_cast_char">Xu Wenwu / The Mandarin</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/ShangChi/AndyLe.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Andy Le</p>
+                            <p class="popular_content_cast_char">Li Ching-Lin / Death Dealer</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/ShangChi/PaulHe.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Paul He</p>
+                            <p class="popular_content_cast_char">Chancellor Hui</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/ShangChi/JaydenTianyiZhang.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Jayden Tianyi Zhang</p>
+                            <p class="popular_content_cast_char">Young Shang-Chi</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/ShangChi/ElodieFong.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Elodie Fong</p>
+                            <p class="popular_content_cast_char">Young Xialing</p>  
+                        </div>
+                    </div>
+                </div>
+                <div class="popular_pd_wrap">
+                    <a class="popular_pd_button" href="#"><img src="icon/play-button-arrowhead.png" alt="">Play</a>
+                    <a class="popular_pd_button" href="#"><img src="icon/download.png" alt="">Download</a>
+                </div>
+            </div>
+            <iframe class="popular_trailer"
+            src="https://www.youtube.com/embed/8YjFbMbfXaQ?autoplay=0&mute=1" 
+            frameborder="0">
+            </iframe>
+        </div>
+
+        <div class="popular_content_wrap" id="AvatarDetail">
+            <div class="popular_content_description">
+                <p class="popular_content_title">The Last Airbender</p>
+                <p class="popular_content_genre">Genre: Adventure &#183; Fantasy</p>
+
+                <p class="popular_content_cast_title">Featured Cast</p>
+                <div class="popular_content_cast">
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/NoahRinger.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Noah Ringer</p>
+                            <p class="popular_content_cast_char">Aang</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/DevPatel.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Dev Patel</p>
+                            <p class="popular_content_cast_char">Zuko</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/NicolaPeltzBeckham.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Nicola Peltz Beckham</p>
+                            <p class="popular_content_cast_char">Katara</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/SummerBishil.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Summer Bishil</p>
+                            <p class="popular_content_cast_char">Azula</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/JacksonRathbone.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Jackson Rathbone</p>
+                            <p class="popular_content_cast_char">Sokka</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/ShaunToub.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Shaun Toub</p>
+                            <p class="popular_content_cast_char">Uncle Iroh</p>  
+                        </div>
+                    </div>
+
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/AasifMandvi.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Aasif Mandvi</p>
+                            <p class="popular_content_cast_char">Commander Zhao</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/CliffCurtis.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Cliff Curtis</p>
+                            <p class="popular_content_cast_char">Fire Lord Ozai</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/SeychelleGabriel.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Seychelle
+                                Gabriel</p>
+                            <p class="popular_content_cast_char">Princess Yue</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/KatharineHoughton.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Katharine Houghton</p>
+                            <p class="popular_content_cast_char">Gran Gran</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/JessicaJadeAndres.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Jessica Jade Andres</p>
+                            <p class="popular_content_cast_char">Suki</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/FrancisGuinan.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Francis
+                                Guinan</p>
+                            <p class="popular_content_cast_char">Master Pakku</p>  
+                        </div>
+                    </div>
+
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/DamonGupton.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Dommon Gupton</p>
+                            <p class="popular_content_cast_char">Monk Gyatso</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/RandallDukKim.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Randall Duk Kim</p>
+                            <p class="popular_content_cast_char">Old Man in Temple</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/JohnDAlonzo.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">John D'Alonzo</p>
+                            <p class="popular_content_cast_char">Zhao's Assistant</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/KeongSim.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Keong Sim</p>
+                            <p class="popular_content_cast_char">Earthbending Father</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/JohnNoble.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">John Noble</p>
+                            <p class="popular_content_cast_char">The Dragon Spirit</p>  
+                        </div>
+                    </div>
+
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/BenCooke.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Ben Cooke</p>
+                            <p class="popular_content_cast_char">Avatar Roku</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/RobertoLomberdi.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Roberto Lomberdi</p>
+                            <p class="popular_content_cast_char">Fire Nation Soldier</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/RiteshRajan.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Ritesh Rajan</p>
+                            <p class="popular_content_cast_char">Fire Nation Soldier</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/MNightShyamalan.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">M. Night Shyamalan</p>
+                            <p class="popular_content_cast_char">Firebender at Earth Prison Camp</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/ManuNarayan.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Manu Narayan</p>
+                            <p class="popular_content_cast_char">Fire Nation Head Prison Guard</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/Avatar/TedOyama.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Ted Oyama</p>
+                            <p class="popular_content_cast_char">Master Pakku</p>  
+                        </div>
+                    </div>
+                </div>
+                <div class="popular_pd_wrap">
+                    <a class="popular_pd_button" href="#"><img src="icon/play-button-arrowhead.png" alt="">Play</a>
+                    <a class="popular_pd_button" href="#"><img src="icon/download.png" alt="">Download</a>
+                </div>
+            </div>
+            <iframe class="popular_trailer"
+            src="https://www.youtube.com/embed/-egQ79OrYCs?autoplay=0&mute=1" 
+            frameborder="0"></iframe>
+        </div>
+
+        <div class="popular_content_wrap" id="MortalKombatDetail">
+            <div class="popular_content_description">
+                <p class="popular_content_title">Mortal Kombat</p>
+                <p class="popular_content_genre">Genre: Action &#183; Fantasy</p>
+
+                <p class="popular_content_cast_title">Featured Cast</p>
+                <div class="popular_content_cast">
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/MortalKombat/LewisTan.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Lewis Tan</p>
+                            <p class="popular_content_cast_char">Cole Young</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/MortalKombat/JessicaMcNamee.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Jessica McNamee</p>
+                            <p class="popular_content_cast_char">Sonya Blade</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/MortalKombat/JoshLawson.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Josh Lawson</p>
+                            <p class="popular_content_cast_char">Kano</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/MortalKombat/JoeTaslim.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Joe Taslim</p>
+                            <p class="popular_content_cast_char">Bi-Han / Sub-Zero</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/MortalKombat/MehcadBrooks.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Mehcad Brooks</p>
+                            <p class="popular_content_cast_char">Jax Briggs</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/MortalKombat/MatildaKimber.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Matilda Kimber</p>
+                            <p class="popular_content_cast_char">Emily Young</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/MortalKombat/LauraBrent.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Laura Brent</p>
+                            <p class="popular_content_cast_char">Allison Young</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/MortalKombat/LauraBrent.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Tadanobu Asano</p>
+                            <p class="popular_content_cast_char">Lord Raiden</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/MortalKombat/HiroyukiSanada.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Hiroyuki Sanada</p>
+                            <p class="popular_content_cast_char">Hanzo Hasashi / Scorpion</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/MortalKombat/ChinHan.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Chin Han</p>
+                            <p class="popular_content_cast_char">Shang Tsung</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/MortalKombat/LudiLin.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Ludi Lin</p>
+                            <p class="popular_content_cast_char">Liu Kang</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/MortalKombat/MaxHuang.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Max Huang</p>
+                            <p class="popular_content_cast_char">Kung Lao</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/MortalKombat/SisiStringer.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Sisi Stringer</p>
+                            <p class="popular_content_cast_char">Mileena</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/MortalKombat/MelanieJarnson.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Melanie Jarnson</p>
+                            <p class="popular_content_cast_char">Nitara</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/MortalKombat/NathanJones.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Nathan Jones</p>
+                            <p class="popular_content_cast_char">Reiko</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/MortalKombat/DanielNelson.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Daniel Nelson</p>
+                            <p class="popular_content_cast_char">Kabal</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/MortalKombat/IanStreetz.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Ian Streetz</p>
+                            <p class="popular_content_cast_char">Ramirez</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/MortalKombat/YukikoShinohara.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Yukiko Shinohara</p>
+                            <p class="popular_content_cast_char">Harumi Hasashi</p>  
+                        </div>
+                    </div>
+                </div>
+                <div class="popular_pd_wrap">
+                    <a class="popular_pd_button" href="#"><img src="icon/play-button-arrowhead.png" alt="">Play</a>
+                    <a class="popular_pd_button" href="#"><img src="icon/download.png" alt="">Download</a>
+                </div>
+            </div>
+            <iframe class="popular_trailer"
+            src="https://www.youtube.com/embed/NYH2sLid0Zc?autoplay=0&mute=1" 
+            frameborder="0"></iframe>
+        </div>
+
+        <div class="popular_content_wrap" id="DemonSlayerDetail">
+            <div class="popular_content_description">
+                <p class="popular_content_title">Demon Slayer the Movie: Mugen Train</p>
+                <p class="popular_content_genre">Genre: Action &#183; Fantasy</p>
+
+                <p class="popular_content_cast_title">Featured Cast</p>
+                <div class="popular_content_cast">
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/DemonSlayer/Natsuki Hanae.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Natsuki Hanae</p>
+                            <p class="popular_content_cast_char">Tanjiro Kamado (voice)</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/DemonSlayer/Akari Kito.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Akari Kito</p>
+                            <p class="popular_content_cast_char">Nezuko Kamado (voice)</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/DemonSlayer/Hiro Shimono.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Hiro Shimono</p>
+                            <p class="popular_content_cast_char">Zenitsu Agatsuma (voice)</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/DemonSlayer/Yoshitsugu Matsuoka.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Yoshitsugu Matsuoka</p>
+                            <p class="popular_content_cast_char">Inosuke Hashibira (voice)</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/DemonSlayer/Satoshi Hino.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Satoshi Hino</p>
+                            <p class="popular_content_cast_char">Kyojuro Rengoku (voice)</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/DemonSlayer/Takahiro Sakurai.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Takahiro Sakurai</p>
+                            <p class="popular_content_cast_char">Giyū Tomioka (voice)</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/DemonSlayer/Toshiyuki Morikawa.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Toshiyuki Morikawa</p>
+                            <p class="popular_content_cast_char">Kagaya Ubuyashiki (voice)</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/DemonSlayer/Rikiya Koyama.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Rikiya Koyama</p>
+                            <p class="popular_content_cast_char">Shinjuro Rengoku (voice)</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/DemonSlayer/Megumi Toyoguchi.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Megumi Toyoguchi</p>
+                            <p class="popular_content_cast_char">Ruka Rengoku (voice)</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/DemonSlayer/Junya Enoki.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Junya Enoki</p>
+                            <p class="popular_content_cast_char">Senjuro Rengoku (voice)</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/DemonSlayer/Mariya Ise.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Mariya Ise</p>
+                            <p class="popular_content_cast_char">Young Kyojuro Renguko (voice)</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/DemonSlayer/Daisuke Hirakawa.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Daisuke Hirakawa</p>
+                            <p class="popular_content_cast_char">Enmu (voice)</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/DemonSlayer/Akira Ishida.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Akira Ishida</p>
+                            <p class="popular_content_cast_char">Akaza (voice)</p>  
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="popular_pd_wrap">
+                    <a class="popular_pd_button" href="#"><img src="icon/play-button-arrowhead.png" alt="">Play</a>
+                    <a class="popular_pd_button" href="#"><img src="icon/download.png" alt="">Download</a>
+                </div>
+            </div>
+            <iframe class="popular_trailer"
+            src="https://www.youtube.com/embed/bFwdl2PDAFM?autoplay=0&mute=1" 
+            frameborder="0"></iframe>
+        </div>
+
+        <div class="popular_content_wrap" id="JohnWickDetail">
+            <div class="popular_content_description">
+                <p class="popular_content_title">John Wick: Chapter 4</p>
+                <p class="popular_content_genre">Genre: Action &#183; Neo-noir</p>
+
+                <p class="popular_content_cast_title">Featured Cast</p>
+                <div class="popular_content_cast">
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/JohnWick/Keanu Reeves.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Keanu Reeves</p>
+                            <p class="popular_content_cast_char">John Wick</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/JohnWick/Donnie Yen.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Donnie Yen</p>
+                            <p class="popular_content_cast_char">Caine</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/JohnWick/Bill Skarsgård.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Bill Skarsgård</p>
+                            <p class="popular_content_cast_char">Marquis de Gramont</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/JohnWick/Ian McShane.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Ian McShane</p>
+                            <p class="popular_content_cast_char">Winston</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/JohnWick/Laurence Fishburne.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Laurence Fishburne</p>
+                            <p class="popular_content_cast_char">Bowery King</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/JohnWick/Lance Reddick.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Lance Reddick</p>
+                            <p class="popular_content_cast_char">Charon</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/JohnWick/Clancy Brown.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Clancy Brown</p>
+                            <p class="popular_content_cast_char">The Harbinger</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/JohnWick/Hiroyuki Sanada.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Hiroyuki Sanada</p>
+                            <p class="popular_content_cast_char">Shimazu</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/JohnWick/Shamier Anderson.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Shamier Anderson</p>
+                            <p class="popular_content_cast_char">Mr Nobody</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/JohnWick/Rina Sawayama.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Rina Sawayama</p>
+                            <p class="popular_content_cast_char">Akira</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/JohnWick/Aimée Kwan.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Aimée Kwan</p>
+                            <p class="popular_content_cast_char">Mia</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/JohnWick/Marko Zaror.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Marko Zaror</p>
+                            <p class="popular_content_cast_char">Chidi</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/JohnWick/Natalia Tena.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">Natalia Tena</p>
+                            <p class="popular_content_cast_char">Katia</p>  
+                        </div>
+                    </div>
+                    <div class="popular_cast_card">
+                        <img src="img/cast_img/JohnWick/George Georgiou.jpg" alt="" class="popular_content_cast_img">
+                        <div class="popular_cast_card_back">
+                            <p class="popular_content_cast_name">George Georgiou</p>
+                            <p class="popular_content_cast_char">Katia</p>  
+                        </div>
+                    </div>
+                </div>
+                <div class="popular_pd_wrap">
+                    <a class="popular_pd_button" href="#"><img src="icon/play-button-arrowhead.png" alt="">Play</a>
+                    <a class="popular_pd_button" href="#"><img src="icon/download.png" alt="">Download</a>
+                </div>
+            </div>
+            <iframe class="popular_trailer"
+            src="https://www.youtube.com/embed/qEVUtrk8_B4?autoplay=0&mute=1" 
+            frameborder="0"></iframe>
+        </div>
+    </div>
+
+    <div class="back_top" onclick="backTop()">
+    </div>
+
+    <footer>
+        <div>
+            <a href="https://www.instagram.com/" target="_blank"><img src="icon/instagram.png" alt=""></a>
+            <a href="https://www.facebook.com/" target="_blank"><img src="icon/facebook.png" alt=""></a>
+            <a href="https://www.twitter.com/" target="_blank"><img src="icon/twitter.png" alt=""></a>
+        </div>
+        <p>Copyright © 2023 JetFlix. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
